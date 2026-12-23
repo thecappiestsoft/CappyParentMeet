@@ -1,0 +1,29 @@
+# KapiParentMeet – rozmowy z rodzicami
+
+**Aplikacja: https://app.cappysoft.pl/KapiParentMeet/**
+
+Narzędzie dla nauczyciela. Układa godziny indywidualnych rozmów z rodzicami, drukuje karteczki, mierzy czas rozmowy i zbiera ustalenia.
+
+Otwórz `index.html` w przeglądarce. Nie trzeba niczego instalować ani zakładać konta. Aplikacja działa po polsku i po angielsku.
+
+## Co jest w środku
+
+- **Czas:** godziny spotkania, przerwy, długość rozmowy, liczba miejsc i rodzin.
+- **Prośby:** „od”, „do”, „dokładnie o”, pierwszeństwo, rodzeństwo w innej klasie, punkty do rozmowy.
+- **Grafik:** program znajduje układ, w którym jak najwięcej rodzin dostaje pasującą godzinę. Gdy brakuje miejsc, pokazuje, kto został bez godziny i co zmienić. Rozmowy można przeciągać; przesunięte są przypięte.
+- **Karteczki:** 8 na stronie A4, a także teksty do e-dziennika i plan dla nauczyciela.
+- **Rozmowy:** zegar, punkty, notatki, ustalenia z terminem, opóźnienie i podpowiedź, jak je nadrobić.
+- **Ustalenia:** lista do zrobienia, obecność rodziców, wydruk i CSV.
+
+## Dane
+
+Wszystko zostaje w przeglądarce nauczyciela. Kopię można zapisać w pliku z hasłem. Karteczki i teksty zawierają tylko imię, godzinę i salę. Notatki można usunąć jednym przyciskiem, a ustalenia zostają.
+
+## Testy
+
+    node tools/test.js
+    node tools/przegladarka.js
+
+Drugi wymaga Chrome. `node tools/ogladanie.js` zapisuje zrzuty ekranów w `tools/out`.
+
+Licencja MIT. © 2026 [CappySoft.pl](https://cappysoft.pl/)
