@@ -1,4 +1,4 @@
-/* KapiParentMeet – godziny rozmów: przydział o najmniejszym koszcie (algorytm węgierski). Bez ekranu, działa też w Node. */
+/* CappyParentMeet – godziny rozmów: przydział o najmniejszym koszcie (algorytm węgierski). Bez ekranu, działa też w Node. */
 (function (g) {
   'use strict';
   const G = g.GRA = {}; G.min = s => { const m = /^(\d\d?):(\d\d)$/.exec(s || ''); return m && +m[1] < 24 && +m[2] < 60 ? m[1] * 60 + +m[2] : NaN; }; const min = G.min; G.godz = m => String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0'); G.ok = s => !isNaN(min(s));
