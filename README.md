@@ -1,5 +1,7 @@
 # CappyParentMeet – rozmowy z rodzicami
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyParentMeet na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappyparentmeet/)
+
 **Aplikacja: https://app.cappysoft.pl/CappyParentMeet/**
 
 Narzędzie dla nauczyciela. Układa godziny indywidualnych rozmów z rodzicami, drukuje karteczki, mierzy czas rozmowy i zbiera ustalenia.
